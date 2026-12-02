@@ -1,0 +1,19 @@
+Zorvex Inc. Engineering Handbook (2026)
+
+Engineering Laptops
+Engineering laptops are refreshed every 3 years. Engineers may request a high-memory laptop with manager approval. A lost or stolen engineering laptop must be reported to the security team within 1 hour, because laptops may hold source code.
+
+Production Access
+Production access requires multi-factor authentication and is reviewed every 90 days. Access that has not been used for 60 days is removed automatically.
+
+On-Call Duty
+On-call engineers receive a stipend of $150 per week of on-call duty. On-call engineers must be able to respond to a page within 15 minutes.
+
+Code Review
+Code changes require at least one approved review before merging. Changes to payment code require two approved reviews.
+
+Customer Data
+Engineers must not store customer data on personal devices. Customer data may only be accessed through approved company systems.
+
+Remote Work for Engineers
+Remote work for engineers follows the company policy. On-call engineers must have a reliable internet connection and a backup connection.
